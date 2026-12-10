@@ -2422,14 +2422,13 @@ index ce0d17137ac7e72d8f23b924c25fda476ecf8b31..716c6133cf0ea4aab2733c8ad3165c10
 -    }
 -}
 diff --git a/crates/metal2vulkan-runtime/src/lib.rs b/crates/metal2vulkan-runtime/src/lib.rs
-index e9d61d2ac604e26ceab20e83f8e39c050ff4c751..a20b0712dc9a223c6c0a22ffd9efebb21c5c53b1 100644
+index e9d61d2ac604e26ceab20e83f8e39c050ff4c751..75b4d850a14e5c1dae3c0e0ba32f84c5b04baba7 100644
 --- a/crates/metal2vulkan-runtime/src/lib.rs
 +++ b/crates/metal2vulkan-runtime/src/lib.rs
-@@ -27,6 +27,9 @@ mod d3d11;
+@@ -27,6 +27,8 @@ mod d3d11;
  mod depth_stencil;
  mod device;
  mod dgc;
-+mod driver_guard;
 +mod driver_guard;
 +mod dummies;
  mod encoder;
