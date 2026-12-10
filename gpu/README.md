@@ -49,8 +49,10 @@ Besides the device and build requirements ([README.md](../README.md),
 [docs/building.md](../docs/building.md)):
 
 - a device whose Vulkan driver metal2vulkan's runtime accepts (it checks a floor of
-  features as it starts). Tested on one phone: Adreno 840 (Qualcomm's driver, Vulkan
-  1.4.295), Android 16;
+  features as it starts). Tested on Adreno 840 (Qualcomm's driver, Vulkan 1.4.295,
+  Android 16) and Mali GPUs without `VK_EXT_robustness2` (such as Mali-G720 MC8 and
+  Mali-G615 MC6), accepted with stand-in null descriptors (`dummies.rs`) and optionalized
+  per-function/blend/logic-op features;
 - [rustup](https://rustup.rs). The reims-vgpu working copy names its toolchain (a dated
   nightly, installed on first use); that toolchain needs the Android target:
   `rustup target add aarch64-linux-android` run inside `work/src/reims-vgpu`.
